@@ -3,4 +3,4 @@ Allow: /
 Disallow: /content/
 Disallow: /scripts/
 
-Sitemap: https://www.dernekyazilimi.org/sitemap.xml
+Sitemap: https://www.dernekyazilimi.org.tr/sitemap.xml

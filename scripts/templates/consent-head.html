@@ -20,7 +20,7 @@ window.__loadGTM = function () {
   loader.src = 'https://www.googletagmanager.com/gtm.js?id={{GTM_ID}}';
   document.head.appendChild(loader);
 };
-if (location.origin === 'https://www.dernekyazilimi.org' || location.origin === 'https://dernekyazilimi.org') {
+if (location.origin === 'https://www.dernekyazilimi.org.tr' || location.origin === 'https://dernekyazilimi.org.tr') {
   if (document.cookie.split(';').some(item => item.trim() === 'cerez_onayi=kabul')) {
     gtag('consent', 'update', {analytics_storage: 'granted'});
     window.__loadGTM();

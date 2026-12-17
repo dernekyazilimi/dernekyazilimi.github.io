@@ -1,6 +1,6 @@
 # Dernek Yazılımı web sitesi
 
-https://www.dernekyazilimi.org/
+https://www.dernekyazilimi.org.tr/
 
 Türkçe, mobil uyumlu statik tanıtım ve dokümantasyon sitesi. Harici font, JavaScript veya Python paket bağımlılığı yoktur.
 

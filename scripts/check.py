@@ -33,7 +33,7 @@ import json
 import re
 import struct
 from xml.etree import ElementTree as ET
-BASE='https://www.dernekyazilimi.org'
+BASE='https://www.dernekyazilimi.org.tr'
 canonical_urls=[]
 for path in pages:
     html=path.read_text()

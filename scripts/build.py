@@ -7,7 +7,7 @@ import json
 import os
 
 ROOT = Path(__file__).resolve().parent.parent
-BASE = 'https://www.dernekyazilimi.org'
+BASE = 'https://www.dernekyazilimi.org.tr'
 REPO = 'https://github.com/dernekyazilimi/dernekyazilimi/blob/main/'
 PAGES = [
  ('hakkinda', 'Proje hakkında', 'Proje Hakkında: Açık Kaynak Dernek Yazılımı', 'Ortak ihtiyaçlardan doğan özgür yazılım.', 'Linux Kullanıcıları Derneği deneyiminden doğan ücretsiz ve açık kaynak dernek yazılımının hikâyesi, mimarisi ve teknik temeli.', ['README.md', 'CLAUDE.md']),

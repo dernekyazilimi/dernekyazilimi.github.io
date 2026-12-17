@@ -2,14 +2,14 @@
 > Üyelik, aidat, bağış, gönüllülük ve resmî yazışma süreçlerini tek bir çatı altında birleştiren, PHP/Laravel tabanlı ücretsiz, açık kaynak ve self-hosted dernek yazılımı (GNU GPLv3).
 
 ## Dokümantasyon ve Sayfalar
-- [Ana Sayfa](https://www.dernekyazilimi.org/): Dernek Yazılımı genel tanıtımı, temel ilkeler ve genel bakış.
-- [Proje hakkında](https://www.dernekyazilimi.org/hakkinda/): Ortak ihtiyaçlardan doğan özgür yazılım. Linux Kullanıcıları Derneği deneyiminden doğan ücretsiz ve açık kaynak dernek yazılımının hikâyesi, mimarisi ve teknik temeli.
-- [Modüller](https://www.dernekyazilimi.org/moduller/): Modüller: Üye Takibi, Aidat, Bağış ve e-Yazışma Üye takip, aidat yönetimi, bağış tahsilatı, gönüllü organizasyonu, duyurular ve e-Yazışma resmî evrak süreçlerini kapsayan modüler dernek araçları.
-- [Entegrasyonlar](https://www.dernekyazilimi.org/entegrasyonlar/): Derneğinizin araçlarıyla bağlantıda. iyzico kartlı ödeme, NetGSM SMS, e-posta, eyazisma.com.tr e-imza araçları, DERBİS üye aktarımı ve WordPress web sitesi API entegrasyonları.
-- [Kurulum](https://www.dernekyazilimi.org/kurulum/): Kendi sunucunuzda, kendi derneğiniz için kurulum rehberi. Self-hosted dernek yazılımı kurulumu: PHP 8.4, Laravel ve MySQL gereksinimleri, yerel geliştirme ortamı, ortam değişkenleri ve canlı sunucu işletim rehberi.
-- [Katkıda bulunun](https://www.dernekyazilimi.org/katki/): Bir katkı, birçok derneğe fayda. Dernek Yazılımı'na kod, test, dokümantasyon, hata bildirimi ve kullanım deneyimiyle katkıda bulunma rehberi ve topluluk kuralları.
-- [Lisans](https://www.dernekyazilimi.org/lisans/): Özgür yazılımın ortak zemini. Dernek Yazılımı'nın özgür yazılım ilkelerini ve kullanıcı haklarını koruyan GNU General Public License v3 (GPLv3) tam lisans metni.
-- [Sık sorulan sorular](https://www.dernekyazilimi.org/sss/): Ücretsiz dernek yazılımının lisansı, kurulumu, ödeme entegrasyonları, veri güvenliği ve katkı süreçleri hakkında sık sorulan sorular ve yanıtları.
+- [Ana Sayfa](https://www.dernekyazilimi.org.tr/): Dernek Yazılımı genel tanıtımı, temel ilkeler ve genel bakış.
+- [Proje hakkında](https://www.dernekyazilimi.org.tr/hakkinda/): Ortak ihtiyaçlardan doğan özgür yazılım. Linux Kullanıcıları Derneği deneyiminden doğan ücretsiz ve açık kaynak dernek yazılımının hikâyesi, mimarisi ve teknik temeli.
+- [Modüller](https://www.dernekyazilimi.org.tr/moduller/): Modüller: Üye Takibi, Aidat, Bağış ve e-Yazışma Üye takip, aidat yönetimi, bağış tahsilatı, gönüllü organizasyonu, duyurular ve e-Yazışma resmî evrak süreçlerini kapsayan modüler dernek araçları.
+- [Entegrasyonlar](https://www.dernekyazilimi.org.tr/entegrasyonlar/): Derneğinizin araçlarıyla bağlantıda. iyzico kartlı ödeme, NetGSM SMS, e-posta, eyazisma.com.tr e-imza araçları, DERBİS üye aktarımı ve WordPress web sitesi API entegrasyonları.
+- [Kurulum](https://www.dernekyazilimi.org.tr/kurulum/): Kendi sunucunuzda, kendi derneğiniz için kurulum rehberi. Self-hosted dernek yazılımı kurulumu: PHP 8.4, Laravel ve MySQL gereksinimleri, yerel geliştirme ortamı, ortam değişkenleri ve canlı sunucu işletim rehberi.
+- [Katkıda bulunun](https://www.dernekyazilimi.org.tr/katki/): Bir katkı, birçok derneğe fayda. Dernek Yazılımı'na kod, test, dokümantasyon, hata bildirimi ve kullanım deneyimiyle katkıda bulunma rehberi ve topluluk kuralları.
+- [Lisans](https://www.dernekyazilimi.org.tr/lisans/): Özgür yazılımın ortak zemini. Dernek Yazılımı'nın özgür yazılım ilkelerini ve kullanıcı haklarını koruyan GNU General Public License v3 (GPLv3) tam lisans metni.
+- [Sık sorulan sorular](https://www.dernekyazilimi.org.tr/sss/): Ücretsiz dernek yazılımının lisansı, kurulumu, ödeme entegrasyonları, veri güvenliği ve katkı süreçleri hakkında sık sorulan sorular ve yanıtları.
 
 ## Kaynaklar ve Depolar
 - [GitHub Organizasyonu](https://github.com/dernekyazilimi): Dernek Yazılımı açık kaynak organizasyonu.
