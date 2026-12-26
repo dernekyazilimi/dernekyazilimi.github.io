@@ -1,6 +1,7 @@
 User-agent: *
-Allow: /
 Disallow: /content/
 Disallow: /scripts/
+Disallow: /blog/content/
+Disallow: /blog/scripts/
 
 Sitemap: https://www.dernekyazilimi.org.tr/sitemap.xml

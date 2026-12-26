@@ -185,7 +185,11 @@ urls = [BASE+'/'] + [BASE+'/'+p[0]+'/' for p in PAGES + POLICIES] + [BASE+'/sss/
 # sitemap.xml bir sitemap index: ana site sayfaları + blog (ayrı proje deposu)
 child_sitemaps = [BASE+'/sitemap-pages.xml', BASE+'/blog/sitemap.xml']
 (ROOT/'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?>\n<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+''.join(f'  <sitemap>\n    <loc>{s}</loc>\n    <lastmod>{today}</lastmod>\n  </sitemap>\n' for s in child_sitemaps)+'</sitemapindex>\n')
-(ROOT/'robots.txt').write_text(f'User-agent: *\nAllow: /\nDisallow: /content/\nDisallow: /scripts/\n\nSitemap: {BASE}/sitemap.xml\n')
+# robots.txt yalnızca alan adının kökünde geçerlidir; /blog/ aynı hosttadır.
+(ROOT/'robots.txt').write_text(
+    f'User-agent: *\nDisallow: /content/\nDisallow: /scripts/\n'
+    f'Disallow: /blog/content/\nDisallow: /blog/scripts/\n'
+    f'\nSitemap: {BASE}/sitemap.xml\n')
 llms_lines = [
     '# Dernek Yazılımı',
     '> Üyelik, aidat, bağış, gönüllülük ve resmî yazışma süreçlerini tek bir çatı altında birleştiren, PHP/Laravel tabanlı ücretsiz, açık kaynak ve self-hosted dernek yazılımı (GNU GPLv3).',
