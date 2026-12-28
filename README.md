@@ -25,6 +25,8 @@ Kaynak proje: https://github.com/dernekyazilimi/dernekyazilimi
 
 ## SEO ve LLM
 
-`scripts/build.py`, yedi sayfanın canonical adreslerini, sayfaya özgü başlık/açıklamalarını, Open Graph ve X kartlarını, WebSite/WebPage ve alt sayfa BreadcrumbList JSON-LD verilerini üretir. Sitemap aynı sayfa listesinden türetilir; robots.txt sitemap adresini duyurur. Ayrıca yapay zekâ ve LLM araçları için kök dizinde `llms.txt` indeksi oluşturulur. İçerik kaynak klasörleri tarama dışında, sayfalar ve görsel varlıklar taramaya açıktır.
+`scripts/build.py`, yedi sayfanın canonical adreslerini, sayfaya özgü başlık/açıklamalarını, Open Graph ve X kartlarını, WebSite/WebPage ve alt sayfa BreadcrumbList JSON-LD verilerini üretir. Sitemap aynı sayfa listesinden türetilir; robots.txt sitemap adresini duyurur. Ayrıca yapay zekâ ve LLM araçları için kök dizinde `llms.txt` indeksi oluşturulur. Kök `robots.txt`, ana sitenin ve aynı alan adındaki `/blog/` projesinin
+`content/` ve `scripts/` klasörlerinin taranmasını engeller; yayımlanan sayfalar, blog, site haritaları ve görsel varlıklar taramaya açıktır.
+Bu kurallar tarama içindir, zaten dizine alınmış bir URL'nin dizinden çıkarılmasını garanti etmez.
 
 Paylaşım görseli: `assets/seo/sosyal-paylasim.png` (1200×630). `scripts/check.py` sitemap kapsamını, robots erişimini, meta etiketlerini, görsel boyutlarını, JSON-LD tutarlılığını ve `llms.txt` geçerliliğini kontrol eder. Search Console kaydı veya arama motoruna manuel gönderim yapılmamıştır.

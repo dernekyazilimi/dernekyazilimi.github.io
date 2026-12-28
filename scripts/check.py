@@ -47,6 +47,9 @@ for path in pages:
     for key in ['description','robots','og:title','og:description','og:url','og:site_name','og:image','og:image:alt','og:image:width','og:image:height','twitter:card','twitter:title','twitter:description','twitter:image','twitter:image:alt']:
         assert tags.get(key),(path,key)
     canonical=re.search(r'<link rel="canonical" href="([^"]+)"',html)[1]
+    relative = path.relative_to(ROOT).parent.as_posix()
+    expected = BASE + ('/' if relative == '.' else '/' + relative + '/')
+    assert canonical == expected, (path, canonical, expected)
     canonical_urls.append(canonical)
     assert tags['og:url']==canonical
     assert tags['twitter:card']=='summary_large_image'
@@ -76,11 +79,21 @@ assert index.getroot().tag==SM+'sitemapindex', 'sitemap.xml must be a sitemap in
 child=[n.text for n in index.findall('.//'+SM+'loc')]
 assert set(child)=={BASE+'/sitemap-pages.xml', BASE+'/blog/sitemap.xml'},(child,'sitemap index')
 robots=(ROOT/'robots.txt').read_text()
+assert (ROOT/'CNAME').read_text().strip() == urlsplit(BASE).netloc
 assert f'Sitemap: {BASE}/sitemap.xml' in robots
+assert len([line for line in robots.splitlines() if line.startswith('Sitemap:')]) == 1
 from urllib.robotparser import RobotFileParser
 policy=RobotFileParser(); policy.parse(robots.splitlines())
 assert all(policy.can_fetch('Googlebot',url) for url in urls)
-assert policy.can_fetch('Googlebot',BASE+'/assets/seo/sosyal-paylasim.png')
+for path in (
+    '/content/hakkinda.html', '/scripts/build.py',
+    '/blog/content/posts/derbis-aktarim-nasil-yapilir-adim-adim-rehber.html',
+    '/blog/content/posts/merhaba-dunya.md', '/blog/scripts/build.py',
+):
+    assert not policy.can_fetch('Googlebot', BASE + path), (path, 'source must not be crawled')
+for path in ('/blog/', '/blog/merhaba-dunya/', '/blog/sitemap.xml',
+             '/blog/feed.xml', '/blog/blog.css', '/assets/seo/sosyal-paylasim.png'):
+    assert policy.can_fetch('Googlebot', BASE + path), (path, 'published URL must be crawlable')
 print('SEO: sitemap, robots, canonical, social images and JSON-LD pass.')
 
 llms=(ROOT/'llms.txt').read_text()
