@@ -60,5 +60,6 @@
 @media (max-width: 860px) {
   #sss .faq { columns: 1; }
 }
-.site-footer .footer-social { order: 4; display: flex; flex-wrap: wrap; gap: .25rem 1rem; margin: 0; padding: 0; list-style: none; font-size: .875rem; }
-.footer-social a { display: inline-block; padding-block: .25rem; }
+.site-footer .footer-social { order: 4; display: flex; flex-wrap: wrap; gap: .5rem; margin: .25rem 0 0; padding: 0; list-style: none; }
+.footer-social a { display: grid; place-items: center; width: 2.25rem; height: 2.25rem; border: 1px solid var(--line); border-radius: 50%; color: var(--ink); transition: background-color .15s, color .15s, border-color .15s; }
+.footer-social a:hover, .footer-social a:focus-visible { background: var(--ink); border-color: var(--ink); color: var(--paper); }
