@@ -29,6 +29,9 @@ PREFERENCES = '<button type="button" data-cookie-preferences hidden>Çerez terci
 POLICIES = [('cerez-politikasi', 'Çerez politikası'), ('kvkk', 'KVKK aydınlatma metni'), ('gizlilik', 'Gizlilik politikası')]
 policy_links = ''.join(f'<a href="/{slug}/">{label}</a>' for slug, label in POLICIES)
 
+# Footer sosyal medya hesapları
+SOCIAL = '<ul class="footer-social" aria-label="Sosyal medya hesapları"><li><a href="https://x.com/dernekyazilimi" rel="me noopener">X</a></li><li><a href="https://www.facebook.com/dernekyazilimi" rel="me noopener">Facebook</a></li><li><a href="https://www.instagram.com/dernekyazilimi" rel="me noopener">Instagram</a></li><li><a href="https://www.linkedin.com/company/dernekyazilimi" rel="me noopener">LinkedIn</a></li><li><a href="https://www.threads.com/@dernekyazilimi" rel="me noopener">Threads</a></li></ul>'
+
 def shell(slug, title, description, body, breadcrumb_label=None, brand_in_title=False, extra_graph=None,
           canonical=True, noindex=False, page_url=None):
     url = page_url or BASE + ('/' + slug + '/' if slug else '/')
@@ -85,12 +88,12 @@ def shell(slug, title, description, body, breadcrumb_label=None, brand_in_title=
 <meta name="twitter:image:alt" content="Dernek Yazılımı — özgür dernek yönetim yazılımı">
 <script type="application/ld+json">{structured_data}</script>
 <link rel="sitemap" type="application/xml" href="/sitemap.xml">
-<link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="/style.css?v=20261123-sss3">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="/style.css?v=20261230-sosyal">
 </head><body>
 <a class="skip" href="#icerik">İçeriğe geç</a>
 <header class="header wrap site-header"><a class="brand" href="/" aria-label="Dernek Yazılımı ana sayfa">{BRAND}</a><nav aria-label="Ana menü">{links}<a class="nav-cta" href="https://github.com/dernekyazilimi">GitHub ↗</a></nav></header>
 {body}
-<footer class="wrap site-footer"><div class="footer-brand"><a class="brand" href="/">{BRAND}</a><p>Ortak ihtiyaçlar. Özgür çözümler.</p></div><nav aria-labelledby="footer-project-title"><span class="footer-title" id="footer-project-title">Proje</span><a href="/hakkinda/#logo">Proje Logosu</a><a href="/lisans/">Proje Lisansı</a><a href="/katki/">Katkıda Bulunma Rehberi</a><a href="/sss/">Sık Sorulan Sorular</a><a href="https://github.com/dernekyazilimi">GitHub Proje Depoları ↗</a></nav><nav class="footer-legal" aria-labelledby="footer-legal-title"><span class="footer-title" id="footer-legal-title">Sözleşmeler ve politikalar</span>{policy_links}{PREFERENCES}</nav></footer>
+<footer class="wrap site-footer"><div class="footer-brand"><a class="brand" href="/">{BRAND}</a><p>Ortak ihtiyaçlar. Özgür çözümler.</p>{SOCIAL}</div><nav aria-labelledby="footer-project-title"><span class="footer-title" id="footer-project-title">Proje</span><a href="/hakkinda/#logo">Proje Logosu</a><a href="/lisans/">Proje Lisansı</a><a href="/katki/">Katkıda Bulunma Rehberi</a><a href="/sss/">Sık Sorulan Sorular</a><a href="https://github.com/dernekyazilimi">GitHub Proje Depoları ↗</a></nav><nav class="footer-legal" aria-labelledby="footer-legal-title"><span class="footer-title" id="footer-legal-title">Sözleşmeler ve politikalar</span>{policy_links}{PREFERENCES}</nav></footer>
 {CONSENT_BODY}
 </body></html>'''
 

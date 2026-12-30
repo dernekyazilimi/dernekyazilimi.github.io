@@ -60,3 +60,5 @@
 @media (max-width: 860px) {
   #sss .faq { columns: 1; }
 }
+.site-footer .footer-social { order: 4; display: flex; flex-wrap: wrap; gap: .25rem 1rem; margin: 0; padding: 0; list-style: none; font-size: .875rem; }
+.footer-social a { display: inline-block; padding-block: .25rem; }
